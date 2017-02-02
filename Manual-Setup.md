@@ -1,3 +1,3 @@
 ## Manual Setup
 
-So you don't trust this app with network permission? Fair enough. The only files
+So you don't trust this app with network permission? Fair enough. The only files that we need are the Careers list and the Skills list. You can download those yourself and add them yourself. They need to go in /GameData/Holocron/Rules on your device. They're just JSON data (plain text). They're safe to open in a text editor to peek around, but if you change them, make sure they are valid JSON, or things will fail.
